@@ -1,5 +1,12 @@
 # PS4 Pocket OS
 
+![Status](https://img.shields.io/badge/STATUS-In_Development-orange?style=for-the-badge)
+![License](https://img.shields.io/badge/PROJECT-Open_Source-brightgreen?style=for-the-badge)
+![Platform](https://img.shields.io/badge/TARGET-ARMv7-blue?style=for-the-badge)
+![Graphics](https://img.shields.io/badge/GRAPHICS-OpenGL_ES_2.0-purple?style=for-the-badge)
+![Build](https://img.shields.io/badge/DESKTOP-Windows-informational?style=for-the-badge)
+![Stage](https://img.shields.io/badge/STAGE-Experimental-lightgrey?style=for-the-badge)
+
 **A PlayStation 4-inspired operating system experience for low-end hardware.**
 
 PS4 Pocket OS is an experimental operating system project focused on bringing a console-like experience to affordable hardware, particularly the Game Stick Lite 4K M8 powered by the Rockchip RK3032.

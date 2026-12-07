@@ -166,7 +166,7 @@ The Windows build and the embedded Linux build will be separate targets sharing 
 ## Development Roadmap
 
 ### Phase 1 — Graphical Shell
-- [ ] Project structure.
+- [X] Project structure.
 - [ ] Windows development build.
 - [ ] Home screen.
 - [ ] Animated background.
